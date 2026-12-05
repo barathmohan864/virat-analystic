@@ -1,0 +1,8 @@
+{
+  "name": "Virat Kohli — Cricket Analytics & Trophy Dashboard",
+  "description": "Complete IPL batting analytics (2008–2026), bowler style matchups, head-to-head comparisons, and major trophy cabinet dedicated to Virat Kohli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
